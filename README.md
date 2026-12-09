@@ -2,6 +2,6 @@
 
 <p align="center"><img src="/images/CPULocalBus-30.jpg" width="425"></p>
 
-This repo contains the MC68040 local bus card project for the [AmigaPCI](https://github.com/AmigaPCI). It supports up to 128MB of fast ram.  
+This repo contains the MC68040 local bus card project for the [AmigaPCI](https://github.com/AmigaPCI). It supports up to 128MB of fast ram.
 
-The documentation at the [AmigaPCI](https://github.com/AmigaPCI) project should be reviewed before building this project.  Technical information on the AmigaPCI Local Bus Port can be found in the [AmigaPCI Hardware Reference Guide](https://github.com/AmigaPCI/AmigaPCI-MainBoard/blob/main/AmigaPCI_Hardware_Reference_Guide.md)
+Documentation of the [AmigaPCI](https://github.com/AmigaPCI/AmigaPCI-MainBoard/wiki) project should be reviewed before building this project.  Specifications of the AmigaPCI Local Bus Port can be found in the [AmigaPCI Hardware Reference Guide](https://github.com/AmigaPCI/AmigaPCI-MainBoard/wiki/3.0-Local-Bus-Port).
